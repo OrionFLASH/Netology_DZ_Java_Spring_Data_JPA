@@ -1,0 +1,16 @@
+# Сборка Maven
+target/
+
+# Логи приложения
+log/
+*.log
+
+# Файлы IDE и ОС
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Конфигурация окружения
+.env
+
